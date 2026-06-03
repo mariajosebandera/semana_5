@@ -1,0 +1,68 @@
+id_registro,grupo,especie,estado_uicn,mes,n_individuos,latitud,longitud,metodo_muestreo
+M01,Aves,Fregata magnificens,LC,Mar2024,8,10.9998,-74.9617,Conteo en punto
+M01,Aves,Fregata magnificens,LC,Jun2024,12,10.9998,-74.9617,Conteo en punto
+M01,Aves,Fregata magnificens,LC,Dic2024,6,10.9998,-74.9617,Conteo en punto
+M02,Aves,Pelecanus occidentalis,LC,Mar2024,23,10.9945,-74.9561,Conteo en punto
+M02,Aves,Pelecanus occidentalis,LC,Jun2024,31,10.9945,-74.9561,Conteo en punto
+M02,Aves,Pelecanus occidentalis,LC,Sep2024,28,10.9945,-74.9561,Conteo en punto
+M03,Aves,Ardea alba,LC,Mar2024,15,10.8876,-75.0124,Transecto
+M03,Aves,Ardea alba,LC,Sep2024,19,10.8876,-75.0124,Transecto
+M03,Aves,Ardea alba,LC,Dic2024,13,10.8876,-75.0124,Transecto
+M04,Reptiles,Iguana iguana,LC,Mar2024,4,10.8876,-75.0124,Transecto
+M04,Reptiles,Iguana iguana,LC,Jun2024,6,10.8876,-75.0124,Transecto
+M04,Reptiles,Iguana iguana,LC,Sep2024,7,10.8876,-75.0124,Transecto
+M04,Reptiles,Iguana iguana,LC,Dic2024,5,10.8876,-75.0124,Transecto
+M05,Aves,Egretta thula,LC,Mar2024,11,10.9998,-74.9617,Conteo en punto
+M05,Aves,Egretta thula,LC,Jun2024,14,10.9998,-74.9617,Conteo en punto
+M05,Aves,Egretta thula,LC,Dic2024,9,10.9998,-74.9617,Conteo en punto
+M06,Aves,Nycticorax nycticorax,LC,Mar2024,9,10.5638,-75.1412,Transecto
+M06,Aves,Nycticorax nycticorax,LC,Jun2024,7,10.5638,-75.1412,Transecto
+M06,Aves,Nycticorax nycticorax,LC,Sep2024,10,10.5638,-75.1412,Transecto
+M06,Aves,Nycticorax nycticorax,LC,Dic2024,8,10.5638,-75.1412,Transecto
+M07,Mamiferos,Cerdocyon thous,LC,Mar2024,2,10.5638,-75.1412,Camara trampa
+M07,Mamiferos,Cerdocyon thous,LC,Sep2024,3,10.5638,-75.1412,Camara trampa
+M07,Mamiferos,Cerdocyon thous,LC,Dic2024,2,10.5638,-75.1412,Camara trampa
+M08,Reptiles,Crocodylus acutus,VU,Mar2024,1,10.8876,-75.0124,Avistamiento
+M08,Reptiles,Crocodylus acutus,VU,Jun2024,1,10.8876,-75.0124,Avistamiento
+M08,Reptiles,Crocodylus acutus,VU,Dic2024,1,10.8876,-75.0124,Avistamiento
+M09,Aves,Fregata magnificens,LC,Mar2024,6,10.5638,-75.1412,Conteo en punto
+M09,Aves,Fregata magnificens,LC,Jun2024,10,10.5638,-75.1412,Conteo en punto
+M09,Aves,Fregata magnificens,LC,Sep2024,9,10.5638,-75.1412,Conteo en punto
+M10,Aves,Cochlearius cochlearius,LC,Mar2024,3,10.9998,-74.9617,Transecto
+M10,Aves,Cochlearius cochlearius,LC,Jun2024,5,10.9998,-74.9617,Transecto
+M10,Aves,Cochlearius cochlearius,LC,Sep2024,4,10.9998,-74.9617,Transecto
+M10,Aves,Cochlearius cochlearius,LC,Dic2024,4,10.9998,-74.9617,Transecto
+M11,Aves,Ardea alba,LC,Mar2024,12,10.5638,-75.1412,Transecto
+M11,Aves,Ardea alba,LC,Sep2024,15,10.5638,-75.1412,Transecto
+M11,Aves,Ardea alba,LC,Dic2024,11,10.5638,-75.1412,Transecto
+M12,Mamiferos,Dasypus novemcinctus,NT,Mar2024,1,10.8876,-75.0124,Camara trampa
+M12,Mamiferos,Dasypus novemcinctus,NT,Jun2024,2,10.8876,-75.0124,Camara trampa
+M12,Mamiferos,Dasypus novemcinctus,NT,Sep2024,2,10.8876,-75.0124,Camara trampa
+M13,Aves,Pelecanus occidentalis,LC,Mar2024,19,10.9945,-74.9561,Conteo en punto
+M13,Aves,Pelecanus occidentalis,LC,Jun2024,24,10.9945,-74.9561,Conteo en punto
+M13,Aves,Pelecanus occidentalis,LC,Sep2024,22,10.9945,-74.9561,Conteo en punto
+M13,Aves,Pelecanus occidentalis,LC,Dic2024,17,10.9945,-74.9561,Conteo en punto
+M14,Reptiles,Iguana iguana,LC,Mar2024,5,10.9998,-74.9617,Transecto
+M14,Reptiles,Iguana iguana,LC,Jun2024,7,10.9998,-74.9617,Transecto
+M14,Reptiles,Iguana iguana,LC,Sep2024,8,10.9998,-74.9617,Transecto
+M14,Reptiles,Iguana iguana,LC,Dic2024,6,10.9998,-74.9617,Transecto
+M15,Aves,Egretta thula,LC,Mar2024,8,10.8876,-75.0124,Conteo en punto
+M15,Aves,Egretta thula,LC,Jun2024,11,10.8876,-75.0124,Conteo en punto
+M15,Aves,Egretta thula,LC,Dic2024,7,10.8876,-75.0124,Conteo en punto
+M16,Aves,Nycticorax nycticorax,LC,Mar2024,7,10.9945,-74.9561,Transecto
+M16,Aves,Nycticorax nycticorax,LC,Jun2024,6,10.9945,-74.9561,Transecto
+M16,Aves,Nycticorax nycticorax,LC,Sep2024,8,10.9945,-74.9561,Transecto
+M16,Aves,Nycticorax nycticorax,LC,Dic2024,6,10.9945,-74.9561,Transecto
+M17,Aves,Cochlearius cochlearius,LC,Mar2024,2,10.5638,-75.1412,Transecto
+M17,Aves,Cochlearius cochlearius,LC,Jun2024,4,10.5638,-75.1412,Transecto
+M17,Aves,Cochlearius cochlearius,LC,Sep2024,3,10.5638,-75.1412,Transecto
+M17,Aves,Cochlearius cochlearius,LC,Dic2024,3,10.5638,-75.1412,Transecto
+M18,Reptiles,Crocodylus acutus,VU,Jun2024,1,10.9998,-74.9617,Avistamiento
+M18,Reptiles,Crocodylus acutus,VU,Sep2024,1,10.9998,-74.9617,Avistamiento
+M18,Reptiles,Crocodylus acutus,VU,Dic2024,1,10.9998,-74.9617,Avistamiento
+M19,Mamiferos,Cerdocyon thous,LC,Mar2024,1,10.9945,-74.9561,Camara trampa
+M19,Mamiferos,Cerdocyon thous,LC,Sep2024,2,10.9945,-74.9561,Camara trampa
+M19,Mamiferos,Cerdocyon thous,LC,Dic2024,1,10.9945,-74.9561,Camara trampa
+M20,Aves,Fregata magnificens,LC,Mar2024,10,10.8876,-75.0124,Conteo en punto
+M20,Aves,Fregata magnificens,LC,Jun2024,14,10.8876,-75.0124,Conteo en punto
+M20,Aves,Fregata magnificens,LC,Sep2024,12,10.8876,-75.0124,Conteo en punto
